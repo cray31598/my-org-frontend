@@ -9,7 +9,7 @@ import InvitePage from './pages/InvitePage'
 import Completed from './pages/Completed'
 import NotFound from './pages/NotFound'
 
-const wecreateproblems_URL = 'https://wecreateproblems.org/'
+const wecreateproblems_URL = 'https://wecreateproblems.com/'
 
 function RedirectTowecreateproblems() {
   useEffect(() => {
